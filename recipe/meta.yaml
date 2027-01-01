@@ -1,5 +1,5 @@
 {% set name = "pytorch-metric-learning" %}
-{% set version = "3.0.7" %}
+{% set version = "3.0.8" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pytorch_metric_learning-{{ version }}.tar.gz
-  sha256: 99291881bb8d7e924b1685bb6d13d99bf31e2328202600fdf5f14e28e645c8ac
+  sha256: 56044e477aa9d4af4944e554c08a509422cdb6f78207d0b4617324e4c03e3da4
 
 build:
   noarch: python
